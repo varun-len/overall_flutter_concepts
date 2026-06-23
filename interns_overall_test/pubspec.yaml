@@ -1,0 +1,49 @@
+name: interns_overall_test
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  dio: ^5.9.2
+  get_it: ^9.2.1
+  responsive_builder: ^0.7.1
+  flutter_riverpod: ^3.3.1
+  injectable: ^3.0.0
+  objectbox: ^5.3.1
+  objectbox_flutter_libs: ^5.3.1
+  flutter_svg:
+  intl:
+  hive:
+  hive_flutter:
+  image_picker:
+  riverpod: ^3.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner:
+  injectable_generator:
+  objectbox_generator:
+
+flutter:
+
+  uses-material-design: true
+
+#  assets:
+#    - assets/images/
+#    - assets/svgs/
+
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
